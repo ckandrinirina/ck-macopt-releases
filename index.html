@@ -26,10 +26,15 @@
 <main class="wrap">
   <section class="hero">
     <h1>ck-macopt</h1>
-    <p class="pitch">A menu bar app that keeps an Intel MacBook Pro at full speed.</p>
+    <p class="pitch">A menu bar app that keeps your MacBook at full speed: fans and throttling on Intel, battery and energy on Apple Silicon.</p>
     <div class="download">
       <a class="btn btn--primary is-disabled" id="download" aria-disabled="true" tabindex="-1"><span class="btn__label" id="download-label">No release yet</span></a>
       <p class="meta num" id="download-meta"></p>
+      <div class="other">
+        <a class="btn btn--borderless btn--sm is-disabled" id="download-other" aria-disabled="true" tabindex="-1"><span class="btn__label" id="download-other-label"></span></a>
+        <span class="meta num" id="download-other-meta"></span>
+      </div>
+      <p class="meta hint">Not sure? Apple menu › About This Mac › Chip</p>
       <noscript><p class="meta">Turn on JavaScript to see the latest version, or get it from the <a href="https://github.com/ckandrinirina/ck-macopt-releases/releases/latest">releases page</a>.</p></noscript>
     </div>
   </section>
@@ -51,7 +56,7 @@
   <section class="section">
     <h2>Made for Intel MacBook Pros</h2>
     <div class="card"><div class="card__body">
-      <p>Fan control and the helper that does it are Intel-only, tuned on a 16-inch MacBook Pro (2019). On another Intel Mac only the sensors it finds are used. It is read-only on Apple Silicon: it shows the live stats and says that fan control is not supported.</p>
+      <p>Fan control and the helper that does it are Intel-only, tuned on a 16-inch MacBook Pro (2019). On another Intel Mac only the sensors it finds are used. The Apple Silicon build does not throttle, so it drops the fan, throttle and GPU tools and looks after the battery instead. This page picks the build for your Mac; the other one is a link below the button.</p>
       <p>It needs macOS 14 or later.</p>
     </div></div>
   </section>

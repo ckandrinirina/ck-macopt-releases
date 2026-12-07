@@ -36,6 +36,8 @@ main { padding-bottom: var(--space-11); }
 
 .download { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-4); margin-top: var(--space-4); }
 .meta { margin: 0; font-size: var(--text-callout); color: var(--color-text-secondary); }
+.other { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4); }
+.hint { font-size: var(--text-footnote); }
 
 .section { margin-top: var(--space-10); display: flex; flex-direction: column; gap: var(--space-6); }
 .section h2 { margin: 0; font-size: var(--text-title2); font-weight: var(--font-weight-semibold); }
