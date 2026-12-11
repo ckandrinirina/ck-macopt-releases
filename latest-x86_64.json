@@ -1,8 +1,8 @@
 {
-  "version": "0.16.0",
-  "url": "https://github.com/ckandrinirina/ck-macopt-releases/releases/download/v0.16.0/ck-macopt-macOS-Intel.zip",
-  "size": 4106605,
-  "sha256": "e720ef84194957a2941d68adf3dda4595a9d69916c43bfd0fbca158011a326c1",
-  "released": "2026-12-10",
+  "version": "0.17.0",
+  "url": "https://github.com/ckandrinirina/ck-macopt-releases/releases/download/v0.17.0/ck-macopt-macOS-Intel.zip",
+  "size": 4104454,
+  "sha256": "edb80e9eaffda926e65b9d09838ae4c45019dba041d8f7f5388d30329b5c899f",
+  "released": "2026-12-11",
   "arch": "x86_64"
 }

@@ -1,8 +1,8 @@
 {
-  "version": "0.16.0",
-  "url": "https://github.com/ckandrinirina/ck-macopt-releases/releases/download/v0.16.0/ck-macopt-macOS-AppleSilicon.zip",
-  "size": 3913291,
-  "sha256": "6639576a4ff46f71bee25c746563bb1c9f6a34fab0813b64edd21c1b9402621c",
-  "released": "2026-12-10",
+  "version": "0.17.0",
+  "url": "https://github.com/ckandrinirina/ck-macopt-releases/releases/download/v0.17.0/ck-macopt-macOS-AppleSilicon.zip",
+  "size": 3911531,
+  "sha256": "5d820be3648cb6c9b774c4d0ae3eac66f8dc3087db127459d43f9bf251dd7647",
+  "released": "2026-12-11",
   "arch": "arm64"
 }
